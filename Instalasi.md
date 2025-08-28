@@ -1,3 +1,5 @@
+![alt](https://drive.google.com/file/d/1A7iXyaEpv-BruiXq_qvVeLbBb0AFeNgh/view?usp=drive_link)
+
 # 📦 Instalasi
 
 Clone repo:
