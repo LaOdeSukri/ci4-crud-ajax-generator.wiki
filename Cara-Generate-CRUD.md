@@ -3,7 +3,7 @@
 ## Cara-Generate-CRUD
 ---
 
-1. Buat file JSON schema tabel, contoh `pegawai.json`:
+Buat file JSON schema tabel, contoh `pegawai.json`:
 
 ```json
 {
