@@ -16,6 +16,7 @@ Buat file JSON schema tabel, contoh `pegawai.json`:
     {"name": "photo", "type": "file", "label": "Foto", "accept": "image/*"}
   ]
 }
+---
 
 # Struktur Project
 
