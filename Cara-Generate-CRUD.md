@@ -3,12 +3,12 @@
 ```markdown
 ## Cara-Generate-CRUD
 
-```json
+```base
 # Cara Generate CRUD
 
 1. Buat file JSON schema tabel, contoh `pegawai.json`:
 
-
+```json
 {
   "table": "pegawai",
   "primaryKey": "id",
