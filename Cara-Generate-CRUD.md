@@ -3,12 +3,12 @@
 
 ## Cara-Generate-CRUD
 
-```markdown
+```json
 # Cara Generate CRUD
 
 1. Buat file JSON schema tabel, contoh `pegawai.json`:
-```bash
-```json
+
+
 {
   "table": "pegawai",
   "primaryKey": "id",
