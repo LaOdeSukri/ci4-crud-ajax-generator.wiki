@@ -1,7 +1,7 @@
 
 ---
 
-## Buat Halaman `Cara-Generate-CRUD`
+## Cara-Generate-CRUD
 
 ```markdown
 # Cara Generate CRUD
