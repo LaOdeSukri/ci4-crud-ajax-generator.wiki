@@ -8,7 +8,7 @@
 
 1. Buat file JSON schema tabel, contoh `pegawai.json`:
 
----json
+```json
 {
   "table": "pegawai",
   "primaryKey": "id",
